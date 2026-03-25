@@ -1,0 +1,251 @@
+:root {
+  --bg: #f8fbff;
+  --light: #eef7ff;
+  --accent: #0ea5e9;      /* sky blue */
+  --accent2: #14b8a6;     /* teal */
+  --accent3: #fb7185;     /* soft coral */
+  --accent-dark: #0369a1;
+  --text: #0f172a;
+  --text-soft: #64748b;
+  --border: #e0f2fe;
+  --radius: 22px;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #eef7ff, #ecfeff, #fff1f2);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+/* NAV */
+.nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 80px;
+  backdrop-filter: blur(16px);
+  background: rgba(255, 255, 255, 0.65);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-container {
+  max-width: 1180px;
+  margin: auto;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.nav-logo {
+  font-size: 2rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #0ea5e9, #14b8a6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--text-soft);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+}
+
+.hero h1 {
+  font-size: clamp(3.5rem, 8vw, 6rem);
+  background: linear-gradient(90deg, #0ea5e9, #14b8a6, #fb7185);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hello {
+  color: var(--accent-dark);
+}
+
+.tagline {
+  margin-top: 1rem;
+  font-size: 1.4rem;
+  color: var(--accent-dark);
+}
+
+.hero-desc {
+  margin-top: 1rem;
+  color: var(--text-soft);
+}
+
+/* SECTION */
+.section {
+  padding: 120px 0;
+}
+
+.section-light {
+  background: var(--light);
+}
+
+.container {
+  max-width: 1180px;
+  margin: auto;
+  padding: 0 8%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 4rem;
+  background: linear-gradient(90deg, #0ea5e9, #14b8a6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* GRID */
+.journey-grid,
+.skills-grid,
+.achievements-grid,
+.creations-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+/* CARDS */
+.journey-card,
+.skill-card,
+.achievement-card,
+.creation-card {
+  background: linear-gradient(135deg, #ffffff, #f0f9ff);
+  padding: 2rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.journey-card:hover,
+.skill-card:hover,
+.achievement-card:hover,
+.creation-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 50px rgba(14, 165, 233, 0.25);
+}
+
+/* TEXT */
+.year {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* SKILLS & ACHIEVEMENTS */
+.skill-card h3,
+.achievement-card h3 {
+  color: var(--accent-dark);
+  margin-bottom: 1rem;
+}
+
+.skill-card li,
+.achievement-card li {
+  list-style: none;
+  margin-bottom: 0.5rem;
+  color: var(--text-soft);
+}
+
+/* MINI SECTIONS */
+.mini-sections {
+  margin-top: 3rem;
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.mini-card {
+  background: linear-gradient(135deg, #ecfeff, #fff1f2);
+  padding: 1.5rem;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  transition: 0.3s;
+}
+
+.mini-card:hover {
+  transform: scale(1.05);
+}
+
+.mini-card h4 {
+  color: var(--accent);
+}
+
+/* BUTTON */
+.btn.primary {
+  background: linear-gradient(135deg, #0ea5e9, #14b8a6);
+  color: white;
+  padding: 14px;
+  border-radius: 40px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn.primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(20, 184, 166, 0.4);
+}
+
+/* FORM */
+.talk-form input,
+.talk-form textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  margin-bottom: 1rem;
+}
+
+.talk-form input:focus,
+.talk-form textarea:focus {
+  border-color: var(--accent);
+  outline: none;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-soft);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .hero {
+    padding: 0 6%;
+  }
+}
